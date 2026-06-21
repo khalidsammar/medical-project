@@ -1,0 +1,54 @@
+# Créer un .gitignore complet à la racine
+@"
+# Environment variables (SECRETS!)
+.env
+.env.local
+.env.*.local
+*.env
+*.env.backup
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs and databases
+*.log
+*.sqlite
+*.db
+
+# Streamlit
+.streamlit/
+
+# Docker
+*.pid
+*.pid.lock
+
+# LangGraph
+langgraph.db
+"@ | Out-File -FilePath ".gitignore" -Encoding UTF8
